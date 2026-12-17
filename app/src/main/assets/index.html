@@ -1,0 +1,47 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Campus Canteen</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#198754">
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+</head>
+<body>
+
+<h1>Campus Canteen</h1>
+<h3>Available Food Items</h3>
+
+<div class="food">
+    <h3>Idli - ₹20</h3>
+    <button onclick="addToCart('Idli',20)">Add to Cart</button>
+</div>
+
+<div class="food">
+    <h3>Dosa - ₹40</h3>
+    <button onclick="addToCart('Dosa',40)">Add to Cart</button>
+</div>
+
+<div class="food">
+    <h3>Biryani - ₹100</h3>
+    <button onclick="addToCart('Biryani',100)">Add to Cart</button>
+</div>
+
+<h2>Shopping Cart</h2>
+<ul id="cart"></ul>
+
+<h3 id="total">Total: ₹0</h3>
+
+<button onclick="placeOrder()">Place Order</button>
+
+<p id="message"></p>
+
+<script src="script.js"></script>
+<script>
+    if ('serviceWorker' in navigator) {
+        navigator.serviceWorker.register('service-worker.js');
+    }
+</script>
+</body>
+</html>
